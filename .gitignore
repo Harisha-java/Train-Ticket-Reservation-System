@@ -1,0 +1,6 @@
+*.class
+*.jar
+.env
+*.log
+.vscode/
+.DS_Store
